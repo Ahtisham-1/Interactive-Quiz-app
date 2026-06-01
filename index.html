@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+        <h1>Quiz Game</h1>
+        <div id="quizHeader">
+          <h2 id="timerDisplay"></h2>
+            <h2>Question <span id="currentQuestionSpan">___</span> out of <span id="totalQuestionSpan">___</span></h2>
+            <h2 id="totalPercentage"></h2>
+            <h2 id="totalScoreDisplay"></h2>
+            <h2 id="finalMessage"></h2>
+        </div>
+        <div id="quizContainer">
+            <h3 id="quizCurrentQuestion"></h3>
+            <h3 id="quizCurrentOptions"></h3>
+        </div>
+        <div>
+            <button id="nextButton">Next</button>
+            <button id="startAgain">Retry</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
